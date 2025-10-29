@@ -1,0 +1,5 @@
+{
+  "name": "Video Segment Analyzer",
+  "description": "An application to visualize video activity in a graph, select segments, and prepare them for cutting. Upload a video to analyze its content, select a specific time range on the interactive graph, play the selected segment, and export it as a new clip.",
+  "requestFramePermissions": []
+}
